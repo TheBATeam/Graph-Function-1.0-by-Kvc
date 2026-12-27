@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title Graph 1.0 Demo File by TheBATeam - www.thebateam.org
+Title Graph 1.0 Demo File by TheBATeam ^(Now Batch-Man^) - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Mode 80,25

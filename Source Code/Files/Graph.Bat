@@ -105,5 +105,5 @@ Echo.
 Echo. Example: Call Graph * 0a 2,2 3,3 4,4 5,5 6,6 7,7 8,8
 Echo. Example: Call Graph * 0c -F "Example.Plot"
 Echo. 
-Echo. For more: visit, https://batchprogrammers.blogspot.com #TheBATeam
+Echo. For more: visit, https://batchprogrammers.blogspot.com #TheBATeam ^(Now Batch-Man^)
 Exit /b %error%

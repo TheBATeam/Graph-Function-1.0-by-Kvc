@@ -6,7 +6,7 @@ REM Easy to use, and making it more efficient for printing at once using batbox.
 
 REM Created and Modified by Kvc, at 1:05 AM, 23.2.2016
 REM For more, visit: batchprogrammers.blogspot.com
-REM #TheBATeam
+REM #TheBATeam (Now Batch-Man)
 
 REM Checking for various parameters of the function...
 If /i "%~1" == "/?" (goto :help)
@@ -113,5 +113,5 @@ Echo.
 Echo. Now, you can execute the code saved in '_Result' variable, using 'Batbox.exe'
 Echo. file...
 Echo. https://batchprogrammers.blogspot.com
-Echo. #TheBATeam
+Echo. #TheBATeam ^(Now Batch-Man^)
 Goto :End
